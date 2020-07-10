@@ -10,8 +10,9 @@
 
 ## Business Model – Ads or per click of the search result
 
-## Underlying Magic – Diet Search uses APIs (application programming interface) to pull from known databases to yield the search results. The databases are maintained by other parties and the cost to operate the search functionality will depend on the monthly search charges.  Diet Search specifically uses Edamam API, Spoonacular API, and Google Maps API. 
+## Underlying Magic – 
+Diet Search uses APIs (application programming interface) to pull from known databases to yield the search results. The databases are maintained by other parties and the cost to operate the search functionality will depend on the monthly search charges.  Diet Search specifically uses Edamam API, Spoonacular API, and Google Maps API. 
 
-## Better/Different – (will look for an example or two)
+## Better/Different – 
 * Yelp - results are not limited to chain restaurants and result order can be manipulated based on fees paid by merchants.  
 * OpenTable - results are not limited to chain restaurants
